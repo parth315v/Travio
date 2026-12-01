@@ -10,6 +10,7 @@ description = "Multi-agent trip planner (Google ADK) with weather, budget, and p
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "streamlit",                    # the optional Streamlit web page (streamlit_app.py)
     "google-adk>=1.15.1",     # agent framework and the built-in web UI
     "geopy>=2.4.1",           # finds coordinates for places (OpenStreetMap)
     "python-dotenv>=1.1.1",   # loads the .env file

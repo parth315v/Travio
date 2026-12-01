@@ -1,0 +1,6 @@
+# requirements.txt: installed by Google Cloud Run during deployment (same packages as pyproject.toml)
+google-adk
+geopy
+python-dotenv
+requests
+streamlit
