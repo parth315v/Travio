@@ -1,0 +1,26 @@
+# pyproject.toml
+# ---------------
+# Travio: a multi-agent trip planner built with Google ADK.
+# "uv sync" installs the packages. "uv run adk web" starts the app. "uv run pytest" runs the tests.
+
+[project]
+name = "travio"
+version = "0.2.0"
+description = "Multi-agent trip planner (Google ADK) with weather, budget, and preference memory"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=1.15.1",     # agent framework and the built-in web UI
+    "geopy>=2.4.1",           # finds coordinates for places (OpenStreetMap)
+    "python-dotenv>=1.1.1",   # loads the .env file
+    "requests>=2.31",         # used by the places tool
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
