@@ -157,8 +157,4 @@ If Google retires a model, change `ADK_MODEL` in `travel_planner/.env` (for exam
 - Open-Meteo and OpenStreetMap are free services. They can be slow or unavailable at times.
 - The workflow test needs `google-adk` installed, so it runs under `uv run pytest` and is skipped without it.
 
-## What I could not verify here
-
-The ADK agent code was written against the ADK documentation (SequentialAgent, output_key,
-ToolContext) but was not run in this environment. Before you present it, run `uv run adk web`
-once and confirm that the trace shows the three ItineraryFlow steps.
+##Live Demo: https://travio.streamlit.app/
